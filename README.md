@@ -6,7 +6,7 @@ Simulator: ArduPlane SITL (Plane), Mission Planner 1.3.83
 
 ## Baseline
 
-Baseline aslinya beberapa kali langsung masuk RTL karena kena `Fence Breach MAXALT` sama `Fence Breach BOUNDARY`. Biar tetap dapat waktu pembanding, ketinggian TAKEOFF dan LOITER diturunin dari 40 ke 35 m, terus radius loiternya dari 80 ke 60 m. Durasi loiter 480 detik, kecepatan 10,5 m/s, dan batas fence tetap.
+Baseline aslinya beberapa kali langsung masuk RTL karena kena Fence Breach MAXALT sama Fence Breach BOUNDARY. Biar tetap dapat waktu pembanding, ketinggian TAKEOFF dan LOITER diturunin dari 40 ke 35 m, terus radius loiternya dari 80 ke 60 m. Durasi loiter 480 detik, kecepatan 10,5 m/s, dan batas fence tetap.
 
 | MAXALT | BOUNDARY |
 |:---:|:---:|
@@ -26,11 +26,11 @@ Bukti konfigurasi awal: [misi contoh termuat](bukti/baseline/plan.webp) dan [kon
 | Baseline revisi | 532,818 | | | |
 | **Selisih** | **84,10% lebih cepat** | | | |
 
-Di sini saya pakai `LOITER_TURNS` 1 putaran, radius 45 m, kecepatan 13 m/s, sama tambahin waypoint pendekatan buat landing. Ketiga percobaan selesai, nggak ada fence breach dan disarmnya normal.
+Di sini saya pakai LOITER_TURNS 1 putaran, radius 45 m, kecepatan 13 m/s, sama tambahin waypoint pendekatan buat landing. Ketiga percobaan selesai, nggak ada fence breach dan disarmnya normal.
 
 ## Cara mengukur waktu
 
-Waktunya dihitung dari `TimeUS` di DataFlash Log, mulai pesan `Throttle armed` sampai `Auto disarmed` setelah landing. Jadi waktu sebelum takeoff, masuk dan keluar loiter, touchdown, sampai jeda sebelum disarm ikut kehitung semua.
+Waktunya dihitung dari TimeUS di DataFlash Log, mulai pesan Throttle armed sampai Auto disarmed setelah landing. Jadi waktu sebelum takeoff, masuk dan keluar loiter, touchdown, sampai jeda sebelum disarm ikut kehitung semua.
 
 | Log | ARM (µs) | DISARM (µs) |
 |---|---:|---:|
@@ -46,7 +46,7 @@ Bukti waktu baseline: [ARM](bukti/baseline/arm.webp) dan [DISARM](bukti/baseline
 
 ## Isi misi
 
-Home: `-35.3632612, 149.1652304`. Ketinggian relatif terhadap home.
+Home: -35.3632612, 149.1652304. Ketinggian relatif terhadap home.
 
 | # | Perintah | Lat, Lon | Alt (m) | Param | Alasan |
 |---|---|---|---:|---|---|
@@ -99,15 +99,6 @@ Kalau pakai rumus R = v² / (g × tan(bank)), kecepatan 13 m/s dan bank 30° itu
 |:---:|:---:|
 | ![ARM 58](bukti/uji3-arm.webp) | ![DISARM 58](bukti/uji3-disarm.webp) |
 | ARM pada TimeUS 34366248. | Auto disarm pada TimeUS 118924911, total 84,559 detik. |
-
-## Cara menjalankan ulang
-
-1. Buka Mission Planner, jalanin Simulation model Plane dari home di atas.
-2. Load `missions/wahana.param` di Full Parameter List, lalu Write Params dan cek lagi nilainya.
-3. Di tab PLAN, load `missions/wahana.waypoints`, lalu Write WPs dan Read WPs.
-4. Pastiin fence aktif dan pusat loiter berjarak 200 m dari home aktual.
-5. ARM normal, masuk AUTO, tunggu landing dan auto disarm.
-6. Catat waktu dari log terus ulangi tiga kali.
 
 ## Batasan dan catatan
 

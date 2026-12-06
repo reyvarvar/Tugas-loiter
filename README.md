@@ -90,12 +90,15 @@ Kalau pakai rumus R = v² / (g × tan(bank)), kecepatan 13 m/s dan bank 30° itu
 | ![ARM 47](bukti/03-track.png) | ![DISARM 47](bukti/04-log-waktu.png) |
 | Log 47 nunjukin lintasan dan waktu armed. | Landing dan auto disarm, total 86,578 detik. |
 
+| Uji 2 - ARM | Uji 2 - DISARM |
+|:---:|:---:|
+| ![ARM 56](bukti/uji2-arm.webp) | ![DISARM 56](bukti/uji2-disarm.webp) |
+| ARM pada TimeUS 41426756. | Auto disarm pada TimeUS 126124530, total 84,698 detik. |
+
 | Uji 3 - ARM | Uji 3 - DISARM |
 |:---:|:---:|
 | ![ARM 58](bukti/uji3-arm.webp) | ![DISARM 58](bukti/uji3-disarm.webp) |
 | ARM pada TimeUS 34366248. | Auto disarm pada TimeUS 118924911, total 84,559 detik. |
-
-Waktu uji 2 dibaca langsung dari BIN 56. Screenshot pembacaan waktunya belum dilampirin.
 
 ## Cara menjalankan ulang
 

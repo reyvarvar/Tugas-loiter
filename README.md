@@ -82,22 +82,22 @@ Kalau pakai rumus R = v² / (g × tan(bank)), kecepatan 13 m/s dan bank 30° itu
 
 | Parameter | PLAN V1 |
 |:---:|:---:|
-| ![Parameter](bukti/01-param.png) | ![PLAN](bukti/02-plan.webp) |
+| ![Parameter](bukti/param.png) | ![PLAN](bukti/plan.webp) |
 | Cek nilai parameter sebelum di-write. | Empat perintah misi, loiter 1 putaran radius 45 m dan jalur pulang ke home. |
 
 | Uji 1 - ARM dan track | Uji 1 - DISARM |
 |:---:|:---:|
-| ![ARM 47](bukti/03-track.png) | ![DISARM 47](bukti/04-log-waktu.png) |
+| ![ARM 47](bukti/uji1arm.png) | ![DISARM 47](bukti/uji1disarm.png) |
 | Log 47 nunjukin lintasan dan waktu armed. | Landing dan auto disarm, total 86,578 detik. |
 
 | Uji 2 - ARM | Uji 2 - DISARM |
 |:---:|:---:|
-| ![ARM 56](bukti/uji2-arm.webp) | ![DISARM 56](bukti/uji2-disarm.webp) |
+| ![ARM 56](bukti/uji2arm.webp) | ![DISARM 56](bukti/uji2disarm.webp) |
 | ARM pada TimeUS 41426756. | Auto disarm pada TimeUS 126124530, total 84,698 detik. |
 
 | Uji 3 - ARM | Uji 3 - DISARM |
 |:---:|:---:|
-| ![ARM 58](bukti/uji3-arm.webp) | ![DISARM 58](bukti/uji3-disarm.webp) |
+| ![ARM 58](bukti/uji3arm.webp) | ![DISARM 58](bukti/uji3disarm.webp) |
 | ARM pada TimeUS 34366248. | Auto disarm pada TimeUS 118924911, total 84,559 detik. |
 
 ## Batasan dan catatan
